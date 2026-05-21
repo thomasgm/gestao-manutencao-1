@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="GestaoManutencao.Api/GestaoManutencao.Api.csproj" />
+  <Project Path="GestaoManutencao.Core/GestaoManutencao.Core.csproj" />
+  <Project Path="GestaoManutencao.Infrastructure/GestaoManutencao.Infrastructure.csproj" />
+  <Project Path="GestaoManutencao.Tests/GestaoManutencao.Tests.csproj" />
+</Solution>
